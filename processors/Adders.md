@@ -14,7 +14,7 @@ Ceiling attachment's main purpose is to replace air with the given block ONLY wh
 * `block`: The namespaced ID of the block that needs to be placed.
 * `needs_wall`: Does it also require at least 1 wall to be present? Defaults to false.
 * `rarity`: The numerical chance between 0 and 1 for the block to be replaced. Defaults to 1.
-* `Random Type`: [Random Type](/Random Type)., depending on how much density you need. Defaults to BLOCK.
+* `Random Type`: [Random Type](/Random-Type)., depending on how much density you need. Defaults to BLOCK.
 
 ### Usage
 
@@ -40,7 +40,7 @@ The Lily Pads processor will add blocks to all fluid blocks, including waterlogg
 
 * `processor_type`: "structure_toolkit:lily_pads"
 * `rarity`: The numerical chance between 0 and 1 for the appearance rate.
-* `Random Type`: [Random Type](../util/Random Type.md)., depending on how much density you need. Defaults to BLOCK.
+* `Random Type`: [Random Type](/Random-Type.md)., depending on how much density you need. Defaults to BLOCK.
 
 ### Usage
 
@@ -71,8 +71,8 @@ The exclusion list can be used to exclude blocks from being selected. If your ex
 * `processor_type`: "structure_toolkit:mushrooms"
 * `exclusion_list`: A list of block IDs that should be excluded from the selector
 * `rarity`: The numerical chance between 0 and 1 for the appearance rate.
-* `Random Type`: [Random Type](/Random Type)., depending on how much density you need. Defaults to BLOCK.
-* `mushroom_Random Type`: [Random Type](/Random Type)., depending on how much variety you need. Defaults to PIECE.
+* `Random Type`: [Random Type](/Random-Type)., depending on how much density you need. Defaults to BLOCK.
+* `mushroom_Random Type`: [Random Type](/Random-Type)., depending on how much variety you need. Defaults to PIECE.
 
 ### Usage
 
@@ -100,8 +100,8 @@ The snow processor will place one or more layers of snow over all blocks.
 * `processor_type`: "structure_toolkit:snow"
 * `rarity`: The numerical chance between 0 and 1 for the appearance rate.
 * `max_height`: The max height of the snow. Defaults to 2.
-* `Random Type`: [Random Type](/Random Type)., depending on how much density you need. Defaults to BLOCK.
-* `height_Random Type`: [Random Type](/Random Type)., for randomizing the height. Defaults to BLOCK.
+* `Random Type`: [Random Type](/Random-Type)., depending on how much density you need. Defaults to BLOCK.
+* `height_Random Type`: [Random Type](/Random-Type)., for randomizing the height. Defaults to BLOCK.
 
 ### Usage
 
@@ -133,7 +133,7 @@ The vines processor will place vines on those locations where it fits. Works for
 * `attach_to_wall`: Is walls ok to attach vines to? Defaults to true.
 * `attach_to_ceiling`: Is ceiling ok to attach vines to? Defaults to true.
 * `rarity`: The numerical chance between 0 and 1 for the appearance rate.
-* `Random Type`: [Random Type](/Random Type)., depending on how much density you need. Defaults to BLOCK.
+* `Random Type`: [Random Type](/Random-Type)., depending on how much density you need. Defaults to BLOCK.
 
 ### Usage
 

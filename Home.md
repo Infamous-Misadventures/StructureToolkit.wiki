@@ -24,20 +24,20 @@ Much of the code in this mod was either written or inspired by him. Be sure to c
 Following Structure Processors are included. Visit the wiki for actual usage details.
 
 ## Replacers
-- [Air Retainer](replacers#air-retainer)
-- [Block Mossify](replacers#block-mossify)
-- [Gradient Replace](replacers#gradient-replace)
-- [Spawner Randomizer](replacers#spawner-randomizer)
+- [Air Retainer](Replacers#air-retainer)
+- [Block Mossify](Replacers#block-mossify)
+- [Gradient Replace](Replacers#gradient-replace)
+- [Spawner Randomizer](Replacers#spawner-randomizer)
 
 ## Adders
-- [Ceiling Attachment](adders#ceiling-attachment)
-- [Lily Pads](adders#lily-pads)
-- [Mushrooms](adders#mushrooms)
-- [Snow](adders#snow)
-- [Vines](adders#vines)
+- [Ceiling Attachment](Adders#ceiling-attachment)
+- [Lily Pads](Adders#lily-pads)
+- [Mushrooms](Adders#mushrooms)
+- [Snow](Adders#snow)
+- [Vines](Adders#vines)
 
 ## Decorators
-- [Flower Pots](decorators#flower-pots)
+- [Flower Pots](Decorators#flower-pots)
 
 ## Utility
-- [Waterlogging Fix](utility#waterlogging-fix)
+- [Waterlogging Fix](Utility#waterlogging-fix)

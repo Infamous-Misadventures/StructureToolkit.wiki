@@ -1,6 +1,6 @@
 Utility processors are mostly there to fix things or handle things.
 
-[Read more about Random Type here.](/Random Type.md)
+[Read more about Random Type here.](/Random-Type)
 
 ## Waterlogging Fix
 
