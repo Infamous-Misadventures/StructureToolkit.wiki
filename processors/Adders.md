@@ -40,7 +40,7 @@ The Lily Pads processor will add blocks to all fluid blocks, including waterlogg
 
 * `processor_type`: "structure_toolkit:lily_pads"
 * `rarity`: The numerical chance between 0 and 1 for the appearance rate.
-* `Random Type`: [Random Type](/Random-Type.md)., depending on how much density you need. Defaults to BLOCK.
+* `Random Type`: [Random Type](/Random-Type)., depending on how much density you need. Defaults to BLOCK.
 
 ### Usage
 
