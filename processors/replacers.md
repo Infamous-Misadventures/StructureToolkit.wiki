@@ -1,5 +1,3 @@
-# Replacers
-
 Replacers are the processors that will replace blocks in your structure. These are meant to complement the vanilla processors. If you are simply replacing one block for another, consider using `minecraft:rule`, instead of any of these replacers.
 
 ## Air Retainer
@@ -11,7 +9,7 @@ The air retainer processor will remove blocks if there used to be air in the ori
 * `processor_type`: "structure_toolkit:air_retainer"
 * `to_replace`: A list of block IDs. If empty or missing, it will replace ALL blocks.
 * `rarity`: The numerical chance between 0 and 1 for the block to be replaced. Defaults to 1.
-* `random_type`: [Random Type](../util/random_type.md). Defaults to BLOCK.
+* `Random Type`: [Random Type](/Random Type). Defaults to BLOCK.
 ### Usage
 
 The Air retainer is used when you want naturally generated caves to intercede your structure. Ideal for structures that need to open up into the caves. For example: cavelike structures.
@@ -25,7 +23,7 @@ Random Type BLOCK will allow you to make a crumbling wall. PIECE on the other ha
   "processor_type": "structure_toolkit:air_retainer",
   "to_replace": ["minecraft:stone"],
   "rarity": 0.9,
-  "random_type": "BLOCK"
+  "Random Type": "BLOCK"
 }
 ```
 
@@ -37,7 +35,7 @@ A simpler version of vanilla's `minecraft:block_age`. Will only apply moss to an
 
 * `processor_type`: "structure_toolkit:block_mossify"
 * `mossiness`: The numerical chance between 0 and 1 for the blocks to be replaced. Higher mossiness, results in more mossy blocks.
-* `random_type`: [Random Type](../util/random_type.md)., depending on how much variety you need. Defaults to BLOCK.
+* `Random Type`: [Random Type](/Random Type)., depending on how much variety you need. Defaults to BLOCK.
 ### Usage
 
 Vanilla block age will also randomly introduce stairs and the likes. This can have some unwanted effects.
@@ -48,7 +46,7 @@ Vanilla block age will also randomly introduce stairs and the likes. This can ha
 {
   "processor_type": "structure_toolkit:block_mossify",
   "mossiness": 0.9,
-  "random_type": "BLOCK"
+  "Random Type": "BLOCK"
 }
 ```
 
@@ -107,7 +105,7 @@ Allows to replace a spawner with another spawner with preset conditions. All spa
 * `max_nearby_entities`: Maximum number of nearby entities of the spawner's type. Defaults to 6.
 * `required_player_range`: Maximum distance in blocks the player can be for the spawner to become active. Defaults to 16 blocks.  
 * `spawn_range`: Maximum range for the spawner to attempt its spawns. Increase to cover a bigger area. Defaults to 4.
-* `random_type`: [Random Type](../util/random_type.md)., depending on how much variety you need. Defaults to BLOCK.
+* `Random Type`: [Random Type](/Random Type)., depending on how much variety you need. Defaults to BLOCK.
 * `spawner_mob_entries`: A list of weighted spawns, structured as follows:
   * `resourcelocation`: The namespaced ID of the mob.
   * `weight`: A numerical weight. can be controlled to increase chance of a specific mob to appear in the spawner.
@@ -129,7 +127,7 @@ This processor can take mobs from any mod, allowing you to add specific mobs to 
   "max_nearby_entities": 6,
   "required_player_range": 16,
   "spawn_range": 4,
-  "random_type": "BLOCK",
+  "Random Type": "BLOCK",
   "spawner_mob_entries": [
     {
       "resourcelocation": "minecraft:pig",

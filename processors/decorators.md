@@ -1,8 +1,6 @@
-# Decorators
-
 Decorator processors will take something that is already there and change it. 
 
-[Read more about Random Type here.](../util/random_type.md)
+[Read more about Random Type here.](/Random Type)
 
 ## Flower Pots
 
@@ -16,7 +14,7 @@ The exclusion list can be used to exclude blocks from being selected. If your ex
 * `includeSaplings`: Indicates whether saplings should be included. Defaults to true.
 * `includeFlowers`: Indicates whether flowers should be included. Defaults to true.
 * `exclusion_list`: A list of block IDs that should be excluded from the selector
-* `random_type`: [Random Type](../util/random_type.md)., depending on how much variety you need. Defaults to BLOCK.
+* `Random Type`: [Random Type](/Random Type)., depending on how much variety you need. Defaults to BLOCK.
 
 ### Usage
 
@@ -32,6 +30,6 @@ Piece random will make sure the same flower is always used. Block random will se
   "includeSaplings":  true,
   "includeFlowers": true,
   "exclusion_list": ["minecraft:potted_cactus"],
-  "random_type": "BLOCK"
+  "Random Type": "BLOCK"
 }
 ```

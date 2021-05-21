@@ -1,5 +1,3 @@
-# Random Type
-
 Structure Toolkit adds 3 types of randoms. This allows for far more control. It was added to allow part of the structure to be random for each appearance of the structure, but the same across the structure.
 
 ## BLOCK
