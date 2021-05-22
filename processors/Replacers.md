@@ -73,20 +73,18 @@ The gradient replace is ideal for representing cracks in buildings. But the poss
 {
   "processor_type": "structure_toolkit:gradient_replace",
   "gradient_list": [
-    [
-      {
-        "resource_location": "minecraft:mossy_cobblestone",
-        "step_size": 0.1
-      },
-      {
-        "resource_location": "minecraft:cobblestone",
-        "step_size": 0.1
-      },
-      {
-        "resource_location": "minecraft:andesite",
-        "step_size": 0.1
-      }
-    ]
+    {
+      "resource_location": "minecraft:mossy_cobblestone",
+      "step_size": 0.1
+    },
+    {
+      "resource_location": "minecraft:cobblestone",
+      "step_size": 0.1
+    },
+    {
+      "resource_location": "minecraft:andesite",
+      "step_size": 0.1
+    }
   ],
   "to_replace": "minecraft:polished_andesite"
 }
