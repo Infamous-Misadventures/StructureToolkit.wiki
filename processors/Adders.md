@@ -4,6 +4,37 @@ They will focus on edge cases that are not possible with the vanilla `minecraft:
 
 Some will use tags and allow for great mod compatibility, making it look like they were part of your structure all along.
 
+## Attachment
+
+Attachment's main purpose is to replace air with the given block ONLY when there is a specific set of blocks around it.
+
+### Format
+
+* `processor_type`: "structure_toolkit:ceiling_attachment"
+* `block`: The namespaced ID of the block that needs to be placed.
+* `requires_sides`: Does it require a specific number of walls to be present? Defaults to 0.
+* `requires_up`: Does it require a block above to be present? Defaults to false.
+* `requires_down`: Does it require a block below to be present? Defaults to false.
+* `rarity`: The numerical chance between 0 and 1 for the block to be replaced. Defaults to 1.
+* `Random Type`: [Random Type](/Random-Type)., depending on how much density you need. Defaults to BLOCK.
+
+### Usage
+
+Attachment allows for attaching blocks to the ceiling or the floor, for example lanterns and cobwebs to the ceiling and random ground decorations on the floor.
+
+### Example
+
+```json
+{
+  "processor_type": "structure_toolkit:attachment",
+  "block": "minecraft:cobweb",
+  "requires_sides": 1,
+  "requires_up": true,
+  "rarity": 0.2,
+  "Random Type": "BLOCK"
+}
+```
+
 ## Ceiling Attachment
 
 Ceiling attachment's main purpose is to replace air with the given block ONLY when there is a full block above it.
